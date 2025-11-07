@@ -68,8 +68,6 @@ Para que o Docker crie as tabelas automaticamente, precisamos criar os seguintes
 3.  Crie a pasta: `[Raiz_do_Projeto]/docker/postgres/contratacao-init/`
 4.  Dentro dela, crie o arquivo `init-contratacao-db.sql` com o script do `ContratacaoService`.
 
-*(Use os scripts SQL que forneci anteriormente para preencher esses arquivos .sql)*
-
 ### 2. Atualizar o `docker-compose.yml`
 
 Substitua o conteúdo do seu arquivo `docker-compose.yml` (na raiz do projeto) por este. Ele foi atualizado para **montar os volumes** com os scripts SQL, inicializando os bancos automaticamente.
